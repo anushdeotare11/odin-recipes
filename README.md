@@ -1,2 +1,2 @@
 # odin-recipes
-first html project of the odine project 
+In this I have only created the basic recipt html page which consist of the hyperlinks for different recipts 
